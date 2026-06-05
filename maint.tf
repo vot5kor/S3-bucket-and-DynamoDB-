@@ -3,6 +3,7 @@
 # ---------------------------------------------------
 resource "aws_s3_bucket" "tf_remote_state" {
   bucket = "kvn-tf-remote-state-dev"
+  force_destroy = true
 
   tags = {
     Name        = "kvn-tf-remote-state-dev"
